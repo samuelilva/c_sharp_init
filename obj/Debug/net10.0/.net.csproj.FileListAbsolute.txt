@@ -1,0 +1,14 @@
+C:\Users\Samue\OneDrive\Nomus\.net\bin\Debug\net10.0\.net.exe
+C:\Users\Samue\OneDrive\Nomus\.net\bin\Debug\net10.0\.net.deps.json
+C:\Users\Samue\OneDrive\Nomus\.net\bin\Debug\net10.0\.net.runtimeconfig.json
+C:\Users\Samue\OneDrive\Nomus\.net\bin\Debug\net10.0\.net.dll
+C:\Users\Samue\OneDrive\Nomus\.net\bin\Debug\net10.0\.net.pdb
+C:\Users\Samue\OneDrive\Nomus\.net\obj\Debug\net10.0\.net.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Samue\OneDrive\Nomus\.net\obj\Debug\net10.0\.net.AssemblyInfoInputs.cache
+C:\Users\Samue\OneDrive\Nomus\.net\obj\Debug\net10.0\.net.AssemblyInfo.cs
+C:\Users\Samue\OneDrive\Nomus\.net\obj\Debug\net10.0\.net.csproj.CoreCompileInputs.cache
+C:\Users\Samue\OneDrive\Nomus\.net\obj\Debug\net10.0\.net.dll
+C:\Users\Samue\OneDrive\Nomus\.net\obj\Debug\net10.0\refint\.net.dll
+C:\Users\Samue\OneDrive\Nomus\.net\obj\Debug\net10.0\.net.pdb
+C:\Users\Samue\OneDrive\Nomus\.net\obj\Debug\net10.0\.net.genruntimeconfig.cache
+C:\Users\Samue\OneDrive\Nomus\.net\obj\Debug\net10.0\ref\.net.dll
